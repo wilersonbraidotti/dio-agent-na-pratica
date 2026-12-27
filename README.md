@@ -84,15 +84,17 @@ Objetivo: [tirar uma ideia do papel].
 
 ### Praticar
 
+<img width="793" height="390" alt="image" src="https://github.com/user-attachments/assets/353f0943-f67a-40d0-a674-866796fef682" />
+<img width="793" height="695" alt="image" src="https://github.com/user-attachments/assets/3055ffc8-ec3c-4efe-bb5d-6e91d7ea05ff" />
+
+
+### Planejar
+
 <img width="785" height="553" alt="image" src="https://github.com/user-attachments/assets/7f2b71a8-fac7-4d5b-94b1-837a26a124c2" />
 <img width="785" height="602" alt="image" src="https://github.com/user-attachments/assets/667204b8-c743-4016-9f0f-783b9ff77a97" />
 <img width="785" height="467" alt="image" src="https://github.com/user-attachments/assets/a5eb88c0-da22-47dd-a8ff-dfff2dfa0fe5" />
 
 
-### Planejar
-
-_Cole o print do seu plano de estudos._
-
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+> Adorei trabalhar com agentes de IA. Eles vão me ajudar a estudar conceitos, praticar e destravar desafios passo a passo e também a montar um plano de estudos para a Formação que eu escolher.
