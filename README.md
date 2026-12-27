@@ -80,7 +80,7 @@ Objetivo: [tirar uma ideia do papel].
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="785" height="446" alt="image" src="https://github.com/user-attachments/assets/5fc27a50-5dd6-486b-8437-be46359e033b" />
 
 ### Praticar
 
