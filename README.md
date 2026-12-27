@@ -74,11 +74,9 @@ Objetivo: [tirar uma ideia do papel].
 
 ## Minha entrega
 
-Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada passo, sem dados pessoais.
-
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="820" height="515" alt="image" src="https://github.com/user-attachments/assets/1373728f-6e47-4019-906b-2f195161ebfe" />
 
 ### Estudar
 
