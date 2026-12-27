@@ -84,7 +84,10 @@ Objetivo: [tirar uma ideia do papel].
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="785" height="553" alt="image" src="https://github.com/user-attachments/assets/7f2b71a8-fac7-4d5b-94b1-837a26a124c2" />
+<img width="785" height="602" alt="image" src="https://github.com/user-attachments/assets/667204b8-c743-4016-9f0f-783b9ff77a97" />
+<img width="785" height="467" alt="image" src="https://github.com/user-attachments/assets/a5eb88c0-da22-47dd-a8ff-dfff2dfa0fe5" />
+
 
 ### Planejar
 
